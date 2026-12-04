@@ -5,9 +5,7 @@
   "scripts": {
     "serve": "vue-cli-service serve",
     "build": "vue-cli-service build",
-    "lint": "vue-cli-service lint",
-    "bancojson": "json-server --watch banco_mock/db.json --port 3000",
-    "BancoJason": "json-server --watch banco_mock/db.json --port 3000"
+    "bancojson": "json-server --watch banco_mock/db.json"
   },
   "dependencies": {
     "core-js": "^3.8.3",
@@ -19,7 +17,6 @@
     "@babel/core": "^7.12.16",
     "@vue/cli-plugin-babel": "~5.0.0",
     "@vue/cli-plugin-router": "~5.0.0",
-    "@vue/cli-service": "~5.0.0",
-    "prettier": "^2.4.1"
+    "@vue/cli-service": "~5.0.0"
   }
 }
